@@ -2,9 +2,11 @@ package com.example.quiz.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
+import com.example.quiz.R
 
 // Set of Material typography styles to start with
 val Typography = Typography(
@@ -32,3 +34,12 @@ val Typography = Typography(
     )
     */
 )
+
+val QuanticoFont = FontFamily(
+    Font(R.font.quantico_regular, FontWeight.Normal),
+    Font(R.font.quantico_bold, FontWeight.Bold),
+    Font(R.font.quantico_italic, FontWeight.Light),
+    Font(R.font.quantico_bolditalic, FontWeight.Thin)
+)
+
+val PixelFont = FontFamily( Font(R.font.jersey, FontWeight.Normal) )

@@ -18,9 +18,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.quiz.R
+import com.example.quiz.components.StartButton
+import com.example.quiz.ui.theme.QuanticoFont
 
 @Composable
 fun QuizScreen(modifier: Modifier) {
@@ -40,32 +44,19 @@ fun QuizScreen(modifier: Modifier) {
             modifier = Modifier.size(100.dp)
         )
 
-        Spacer(modifier = Modifier.height(16.dp))
-
-    }
-
-}
-
-@Composable
-fun StartButton() {
-
-    Column(
-        modifier = Modifier,
-        verticalArrangement = Arrangement.spacedBy(22.dp)
-    ) {
+        Spacer(modifier = Modifier.height(60.dp))
 
         Text(
             text = "QUIZATRON 3000",
-            fontSize = 20.sp
+            fontSize = 38.sp,
+            fontFamily = QuanticoFont,
+            fontWeight = FontWeight.Bold
         )
 
-        Button(
-            onClick = (TODO())
-        ) {
-            Text(
-                text = "COMEÇAR!"
-            )
-        }
+        StartButton(
+            colorButton = Color(255, 235, 59, 255),
+            colorContent = Color(0, 0, 0, 255)
+        )
 
     }
 
